@@ -44,7 +44,9 @@ export default function Home() {
       </section>
 
       {/* DESTACADOS */}
-      <section className="px-6 pb-20 sm:px-10 sm:pb-28">
+      <section 
+      id="preview1"
+      className="px-6 pb-20 sm:px-10 sm:pb-28">
         <div className="mx-auto max-w-7xl">
           <div className="mb-10 flex flex-col gap-4 sm:mb-14 sm:flex-row sm:items-end sm:justify-between">
             <div>
