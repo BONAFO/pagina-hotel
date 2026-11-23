@@ -53,7 +53,7 @@ export default function Rooms() {
       </section>
 
       {/* Listado de habitaciones */}
-      <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 sm:py-24 lg:px-10">
+      <section id="preview" className="mx-auto max-w-7xl px-5 py-20 sm:px-8 sm:py-24 lg:px-10">
         <div className="mb-10 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <div>
             <p className="mb-3 text-[10px] tracking-[0.25em] text-[#987747]">

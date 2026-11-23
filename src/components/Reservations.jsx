@@ -84,7 +84,7 @@ export default function Reservations() {
           </div>
         </section>
 
-        <section className="bg-[#faf8f3] px-6 py-16 sm:px-10 sm:py-20">
+        <section id="preview" className="bg-[#faf8f3] px-6 py-16 sm:px-10 sm:py-20">
           <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[0.7fr_1.3fr] lg:gap-20">
             <div className="lg:pt-4">
               <div className="mb-5 flex items-center gap-3 text-[#a17d43]">
